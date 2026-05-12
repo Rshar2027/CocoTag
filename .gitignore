@@ -1,0 +1,44 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Xcode — build artifacts
+build/
+DerivedData/
+*.xcuserstate
+*.xcuserdatad/
+xcuserdata/
+*.moved-aside
+*.xccheckout
+*.xcscmblueprint
+
+# Xcode — user-specific schemes (we keep shared ones via xcshareddata)
+NFCAlarm.xcodeproj/xcuserdata/
+NFCAlarm.xcodeproj/project.xcworkspace/xcuserdata/
+
+# Swift package manager
+.swiftpm/
+Packages/
+.build/
+Package.resolved
+
+# CocoaPods / Carthage (we don't use these but future-proof)
+Pods/
+Carthage/Build/
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Secrets
+*.cer
+*.mobileprovision
+*.p12
+.env
